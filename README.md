@@ -24,6 +24,9 @@
 <td><a href="https://clay624.github.io/growth-tools/">Try it live</a> · <a href="https://github.com/clay624/growth-tools">source</a></td>
 <td><a href="https://github.com/clay624/meta-capi-worker">Source + setup</a></td>
 </tr>
+<tr>
+<td colspan="2"><a href="https://github.com/clay624/lens"><img src="card-lens.svg" alt="Lens: Claude in Meta Ray-Ban glasses, rebuilt for safety" width="50%"></a><br><a href="https://github.com/clay624/lens">Lens</a>: a security-hardened rebuild of an open-source glasses project. Encrypted pairing, voice approvals, privacy pause.</td>
+</tr>
 </table>
 
 ### How I work
@@ -44,6 +47,7 @@
 <img src="https://img.shields.io/badge/Stripe-0B0B0C?style=flat-square&logo=stripe&logoColor=FF521C" alt="Stripe">
 <img src="https://img.shields.io/badge/Claude-0B0B0C?style=flat-square&logo=anthropic&logoColor=FF521C" alt="Claude">
 <img src="https://img.shields.io/badge/TypeScript-0B0B0C?style=flat-square&logo=typescript&logoColor=FF521C" alt="TypeScript">
+<img src="https://img.shields.io/badge/Swift-0B0B0C?style=flat-square&logo=swift&logoColor=FF521C" alt="Swift">
 <img src="https://img.shields.io/badge/Cloudflare%20Workers-0B0B0C?style=flat-square&logo=cloudflareworkers&logoColor=FF521C" alt="Cloudflare Workers">
 </p>
 
